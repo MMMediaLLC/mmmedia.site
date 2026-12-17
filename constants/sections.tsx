@@ -87,12 +87,10 @@ export const sections: Record<Language, SectionData[]> = {
       id: 'projects',
       title: 'Проекти',
       projects: [
-        { title: 'Gostivarpress.mk', url: 'https://gostivarpress.mk', description: 'Информативен портал за Гостивар и Полошкиот регион.' },
-        { title: 'Локален водич', url: 'https://vodic.gostivarpress.mk', description: 'Каталог на локални бизниси и услуги во Гостивар.' },
-        { title: 'Вечен спомен', url: 'https://vecenspomen.mk', description: 'Платформа за читулки и спомени за цела Македонија.' },
-        { title: 'Врска за работа', url: 'https://vrskazarabota.mk', description: 'Портал за огласи за работа.' },
-        { title: 'Docura', url: 'https://docura.cc', description: 'AI анализа на договори, тендери и PDF документи.' },
-        { title: 'MKradio.online', url: 'https://mkradio.online', description: 'Македонско народно радио, онлајн стриминг.' }
+        { title: 'Gostivarpress.mk', url: 'https://gostivarpress.mk', description: 'Информативен портал со вести од Македонија и светот.' },
+        { title: 'Vrskazarabota.mk', url: 'https://vrskazarabota.mk', description: 'Портал за огласи за работа.' },
+        { title: 'Vecenspomen.mk', url: 'https://vecenspomen.mk', description: 'Платформа за читулки и спомени за цела Македонија.' },
+        { title: 'GPRESS Local Guide', url: 'https://vodic.gostivarpress.mk', description: 'Каталог на локални бизниси и услуги.' }
       ]
     },
     {
@@ -159,12 +157,10 @@ export const sections: Record<Language, SectionData[]> = {
       id: 'projects',
       title: 'Projects',
       projects: [
-        { title: 'Gostivarpress.mk', url: 'https://gostivarpress.mk', description: 'News portal for Gostivar and the Polog region.' },
-        { title: 'Local Guide', url: 'https://vodic.gostivarpress.mk', description: 'Directory of local businesses and services in Gostivar.' },
-        { title: 'Vecen Spomen', url: 'https://vecenspomen.mk', description: 'Memorial and obituary platform for all of Macedonia.' },
-        { title: 'Vrska za rabota', url: 'https://vrskazarabota.mk', description: 'Job listings portal.' },
-        { title: 'Docura', url: 'https://docura.cc', description: 'AI analysis of contracts, tenders and PDF documents.' },
-        { title: 'MKradio.online', url: 'https://mkradio.online', description: 'Macedonian folk radio, online streaming.' }
+        { title: 'Gostivarpress.mk', url: 'https://gostivarpress.mk', description: 'News portal covering Macedonia and the world.' },
+        { title: 'Vrskazarabota.mk', url: 'https://vrskazarabota.mk', description: 'Job listings portal.' },
+        { title: 'Vecenspomen.mk', url: 'https://vecenspomen.mk', description: 'Memorial and obituary platform for all of Macedonia.' },
+        { title: 'GPRESS Local Guide', url: 'https://vodic.gostivarpress.mk', description: 'Directory of local businesses and services.' }
       ]
     },
     {
