@@ -3,12 +3,19 @@ import { motion, AnimatePresence } from 'framer-motion';
 import Section from './components/Section';
 import ContactSection from './components/ContactSection';
 import ExpertiseSection from './components/ExpertiseSection';
+import ProjectsSection from './components/ProjectsSection';
 import Layout from './components/Layout';
 import { sections, type Language } from './constants/sections';
 
 export default function LandingPage() {
   const [activeSection, setActiveSection] = useState(0);
-  const [language, setLanguage] = useState<Language>('en');
+  const [language, setLanguage] = useState<Language>(() => {
+    try {
+      const saved = localStorage.getItem('mm-lang');
+      if (saved === 'mk' || saved === 'en') return saved;
+    } catch {}
+    return 'mk';
+  });
   const [hoveredNav, setHoveredNav] = useState<number | null>(null);
   const containerRef = useRef<HTMLDivElement>(null);
   const sectionRefs = useRef<(HTMLDivElement | null)[]>([]);
@@ -17,6 +24,7 @@ export default function LandingPage() {
 
   useEffect(() => {
     document.documentElement.lang = language;
+    try { localStorage.setItem('mm-lang', language); } catch {}
 
     const currentAbout = currentSections.find(s => s.id === 'about');
     const currentExpertise = currentSections.find(s => s.id === 'expertise');
@@ -190,6 +198,8 @@ export default function LandingPage() {
           >
             {section.id === 'contact' ? (
               <ContactSection isActive={index === activeSection} language={language} />
+            ) : section.id === 'projects' ? (
+              <ProjectsSection {...section} isActive={index === activeSection} />
             ) : section.id === 'expertise' ? (
               <ExpertiseSection {...section} isActive={index === activeSection} language={language} />
             ) : (

@@ -10,6 +10,12 @@ export interface ExpertiseItem {
   icon: LucideIcon;
 }
 
+export interface ProjectItem {
+  title: string;
+  description: string;
+  url: string;
+}
+
 export interface SectionData {
   id: string;
   subtitle?: React.ReactNode;
@@ -19,6 +25,7 @@ export interface SectionData {
   buttonText?: string;
   backgroundImage?: string;
   items?: ExpertiseItem[];
+  projects?: ProjectItem[];
 }
 
 export const sections: Record<Language, SectionData[]> = {
@@ -66,7 +73,7 @@ export const sections: Record<Language, SectionData[]> = {
         {
           title: "Фотографија",
           icon: Camera,
-          description: "Професионални фото-репортажи и документарна фотографија, вклучувајќи работа во комплексни и чуствителни окружувања."
+          description: "Професионални фото-репортажи и документарна фотографија, вклучувајќи работа во комплексни и чувствителни средини."
         },
         {
           title: "UAV операции",
@@ -75,6 +82,18 @@ export const sections: Record<Language, SectionData[]> = {
         }
       ],
       backgroundImage: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1920&q=80'
+    },
+    {
+      id: 'projects',
+      title: 'Проекти',
+      projects: [
+        { title: 'Gostivarpress.mk', url: 'https://gostivarpress.mk', description: 'Информативен портал за Гостивар и Полошкиот регион.' },
+        { title: 'Локален водич', url: 'https://vodic.gostivarpress.mk', description: 'Каталог на локални бизниси и услуги во Гостивар.' },
+        { title: 'Вечен спомен', url: 'https://vecenspomen.mk', description: 'Платформа за читулки и спомени за цела Македонија.' },
+        { title: 'Врска за работа', url: 'https://vrskazarabota.mk', description: 'Портал за огласи за работа.' },
+        { title: 'Docura', url: 'https://docura.cc', description: 'AI анализа на договори, тендери и PDF документи.' },
+        { title: 'MKradio.online', url: 'https://mkradio.online', description: 'Македонско народно радио, онлајн стриминг.' }
+      ]
     },
     {
       id: 'contact',
@@ -135,6 +154,18 @@ export const sections: Record<Language, SectionData[]> = {
         }
       ],
       backgroundImage: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1920&q=80'
+    },
+    {
+      id: 'projects',
+      title: 'Projects',
+      projects: [
+        { title: 'Gostivarpress.mk', url: 'https://gostivarpress.mk', description: 'News portal for Gostivar and the Polog region.' },
+        { title: 'Local Guide', url: 'https://vodic.gostivarpress.mk', description: 'Directory of local businesses and services in Gostivar.' },
+        { title: 'Vecen Spomen', url: 'https://vecenspomen.mk', description: 'Memorial and obituary platform for all of Macedonia.' },
+        { title: 'Vrska za rabota', url: 'https://vrskazarabota.mk', description: 'Job listings portal.' },
+        { title: 'Docura', url: 'https://docura.cc', description: 'AI analysis of contracts, tenders and PDF documents.' },
+        { title: 'MKradio.online', url: 'https://mkradio.online', description: 'Macedonian folk radio, online streaming.' }
+      ]
     },
     {
       id: 'contact',

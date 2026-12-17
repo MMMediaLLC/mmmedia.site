@@ -91,7 +91,7 @@ const Section: React.FC<SectionProps> = ({
 
           {showButton && (
             <motion.a
-              href="mailto:contact@mmmedia.site"
+              href="#contact"
               whileTap={{ scale: 0.98 }}
               className="group bg-primary text-white font-bold py-4 px-10 md:py-6 md:px-16 rounded-xl flex items-center justify-center gap-5 transition-all w-fit cursor-pointer border border-primary/20"
             >

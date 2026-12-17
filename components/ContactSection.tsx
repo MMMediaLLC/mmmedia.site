@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Mail, ArrowRight } from 'lucide-react';
+import { Mail, ArrowRight, Phone, MessageCircle } from 'lucide-react';
 import type { Language } from '../constants/sections';
 import { BrandingSeal, SectionBadge } from './Section';
 
@@ -8,6 +8,10 @@ interface ContactSectionProps {
   isActive: boolean;
   language: Language;
 }
+
+const PHONE_DISPLAY = '+389 70 229 279';
+const PHONE_TEL = '+38970229279';
+const PHONE_WA = '38970229279';
 
 const contactData = {
   mk: {
@@ -103,6 +107,7 @@ const ContactSection: React.FC<ContactSectionProps> = ({ isActive, language }) =
             {data.subtitle}
           </p>
 
+          <div className="flex flex-col sm:flex-row flex-wrap gap-3 md:gap-4">
           <motion.a
             href={`mailto:${data.info.email}`}
             whileTap={{ scale: 0.98 }}
@@ -111,6 +116,25 @@ const ContactSection: React.FC<ContactSectionProps> = ({ isActive, language }) =
             <span className="text-[10px] md:text-[11px] uppercase tracking-[0.4em] font-black">{data.button}</span>
             <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
           </motion.a>
+          <motion.a
+            href={`https://wa.me/${PHONE_WA}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            whileTap={{ scale: 0.98 }}
+            className="group text-white/80 hover:text-white font-bold py-5 px-8 md:py-6 md:px-10 rounded-xl flex items-center justify-center gap-4 transition-all w-fit cursor-pointer border border-white/10 hover:border-primary/50 bg-white/[0.02]"
+          >
+            <MessageCircle size={18} className="text-primary" />
+            <span className="text-[10px] md:text-[11px] uppercase tracking-[0.4em] font-black">WhatsApp</span>
+          </motion.a>
+          <motion.a
+            href={`tel:${PHONE_TEL}`}
+            whileTap={{ scale: 0.98 }}
+            className="group text-white/80 hover:text-white font-bold py-5 px-8 md:py-6 md:px-10 rounded-xl flex items-center justify-center gap-4 transition-all w-fit cursor-pointer border border-white/10 hover:border-primary/50 bg-white/[0.02]"
+          >
+            <Phone size={18} className="text-primary" />
+            <span className="text-[10px] md:text-[11px] tracking-[0.2em] font-black">{PHONE_DISPLAY}</span>
+          </motion.a>
+          </div>
         </motion.div>
       </div>
 
